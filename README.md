@@ -10,6 +10,13 @@
 
 This project implements a document scanner using **classical image processing** techniques. It locates a paper document in a photograph, estimates four corners, corrects perspective distortion, and produces a readable enhanced image. A Streamlit interface provides interactive upload, before/after previews, and PNG export. No model training or external dataset is required.
 
+## Project Report and Presentation
+
+- [Complete project report (PDF)](docs/Smart_Document_Scanner_Report.pdf)
+- [Five-slide presentation (PowerPoint)](docs/Smart_Document_Scanner_Presentation.pptx)
+
+Local review on 9 December 2026: 10 processing tests passed; all four modes processed the included sample and encoded PNG. Browser UI and public deployment still require verification.
+
 ## Project Poster
 
 [View the academic project poster (PDF)](Smart_Document_Scanner_Project_Poster.pdf)
@@ -40,6 +47,9 @@ If no reliable four-corner contour is found, the app **warns the user and skips 
 smart-document-scanner/
 ├── README.md
 ├── Smart_Document_Scanner_Project_Poster.pdf
+├── docs/
+│   ├── Smart_Document_Scanner_Report.pdf
+│   └── Smart_Document_Scanner_Presentation.pptx
 ├── app.py
 ├── image_processing.py
 ├── requirements.txt
@@ -55,7 +65,7 @@ smart-document-scanner/
 ## Installation
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/smart-document-scanner.git
+git clone <your-repository-url>
 cd smart-document-scanner
 python -m venv .venv
 ```
