@@ -10,6 +10,13 @@
 
 This project implements a document scanner using **classical image processing** techniques. It locates a paper document in a photograph, estimates four corners, corrects perspective distortion, and produces a readable enhanced image. A Streamlit interface provides interactive upload, before/after previews, and PNG export. No model training or external dataset is required.
 
+## Live Application
+
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://smart-document-scanner-erdem.streamlit.app/)
+
+The application is available online and can be tested without installing any software locally.
+
+
 ## Project Report and Presentation
 
 - [Complete project report (PDF)](docs/Smart_Document_Scanner_Report.pdf)
